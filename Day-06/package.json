@@ -1,6 +1,7 @@
 {
-  "name": "day06appln",
+  "name": "day_06",
   "version": "1.0.0",
+  "description": "",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -9,8 +10,9 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
     "fs": "^0.0.1-security"
   }
 }
